@@ -1,0 +1,8 @@
+edge-tts
+SpeechRecognition
+pyautogui
+playsound==1.2.2
+pyaudio
+deep-translator
+requests
+wikipedia-api
